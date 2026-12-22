@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f1e9">
+<meta name="description" content="Geometry-preserving transformations of the plane — under construction.">
+<title>Geometry-preserving transformations of the plane — Mathematical Marigolds</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
+:root{--ink:#242c2a;--muted:#64716c;--cream:#f5f1e9;--green:#183f37;--lime:#d9e4a7;--line:#d9d8ce;--terra:#a2623b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 'DM Sans',Arial,sans-serif}h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.15}h1{font-size:clamp(3rem,6.5vw,6.4rem);letter-spacing:-.045em;margin:0 0 24px}h2{font-size:clamp(2.15rem,4.6vw,4.2rem);letter-spacing:-.035em;margin:0 0 24px}h3{font-size:1.6rem;margin:0 0 12px}p{margin:0 0 18px}a{color:inherit}a:focus-visible{outline:3px solid #a2623b;outline-offset:5px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:18px max(5vw,22px);border-bottom:1px solid var(--line);gap:16px}.brand{font-family:Georgia,serif;font-size:1.2rem;letter-spacing:-.03em;font-weight:bold;text-decoration:none}.brand span{color:#b77b52}.navlinks{display:flex;gap:26px;flex-wrap:wrap}.navlinks a{text-decoration:none;font-size:.84rem}.navlinks a:hover{text-decoration:underline}.eyebrow{text-transform:uppercase;font-size:.72rem;letter-spacing:.18em;font-weight:700;color:var(--terra);margin-bottom:19px}
+.container{max-width:1180px;margin:auto;padding:74px 32px}.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:7vw;align-items:center;padding-top:100px;padding-bottom:76px}.hero p{font-size:1.12rem;max-width:570px}.cta{display:inline-flex;align-items:center;gap:14px;background:var(--green);color:white;padding:15px 22px;text-decoration:none;font-weight:600;font-size:.9rem;width:max-content;margin-top:12px}.cta:hover{background:#28594c}.question{border-left:1px solid var(--line);padding:22px 0 22px 42px;align-self:center}.question .count{font:clamp(4.8rem,9vw,8rem)/1 Georgia,serif;letter-spacing:-.06em;color:#ad664b;white-space:nowrap}.question .count span{font-size:.46em;color:var(--green);vertical-align:middle;margin:0 .08em}.question p{font-size:1rem;margin:16px 0 0;max-width:280px;color:var(--muted)}
+.explanation{border-top:1px solid var(--line)}.intro{display:grid;grid-template-columns:.85fr 1.15fr;gap:7vw}.intro p,.intro li{font-size:1.06rem}.intro ol{padding-left:24px;margin:0 0 24px}.intro li{padding:3px 0 5px 4px}.intro .definition{margin-top:28px;border-top:1px solid var(--line);padding-top:22px}.operations{display:grid;gap:0;margin:0}.operations>div{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:baseline;border-top:1px solid var(--line);padding:17px 0}.operations>div:last-child{border-bottom:1px solid var(--line)}.operations dt{font:1.85rem/1 Georgia,serif;color:var(--terra)}.operations dd{margin:0;font-size:1rem}.operations strong{display:block;color:var(--green);font-size:1.03rem;margin-bottom:3px}.combinations{background:#e8e9dc}.split{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:start}.table-wrap{background:#fff;padding:12px 22px 20px;border:1px solid var(--line)}table{width:100%;border-collapse:collapse;text-align:left;font-size:.95rem}th,td{padding:13px 5px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:.78rem;font-weight:700;color:var(--muted)}td:first-child{width:33%;color:var(--muted)}td:last-child{font-weight:600;letter-spacing:.035em;line-height:1.8}.example{margin-top:23px;border-left:3px solid var(--terra);padding-left:18px}.example p{margin:0}
+.dark{background:var(--green);color:#fff}.dark .eyebrow{color:#d5b38a}.dark p{color:#d8e3d9}.lab-head{max-width:800px}.lab-container{max-width:1440px;margin:0 auto;padding:74px 32px 70px}.lab-frame{background:#f4f7f6;border:1px solid #789086;box-shadow:0 12px 35px #092e2540;margin:28px 0 0;display:block;width:100%;height:1120px;overflow:auto}.lab-link{display:inline-block;margin-top:14px;color:#dce8ba;font-size:.88rem}.note-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:7vw}.note-grid p{font-size:1.06rem}.footer{padding:25px 5vw;display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);font-size:.8rem;color:var(--muted)}
+@media(max-width:800px){.hero,.intro,.split,.note-grid{grid-template-columns:1fr;gap:30px}.container{padding:55px 22px}.hero{padding-top:65px}.question{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}.question .count{font-size:5.1rem}.question p{max-width:none}.lab-container{padding:55px 14px}.navlinks{gap:12px}.navlinks a{font-size:.77rem}.footer{flex-wrap:wrap}}@media(max-width:440px){nav{align-items:flex-start;flex-direction:column}.brand{font-size:1.13rem}.lab-container{padding-left:8px;padding-right:8px}.table-wrap{padding:7px 12px 12px}.cta{max-width:100%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+body{min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+.placeholder{padding-top:100px;padding-bottom:100px}
+.placeholder h1{max-width:1000px}
+.construction{border-top:1px solid var(--line);margin-top:40px;padding-top:26px}
+.construction p{color:var(--muted);font-size:1.15rem}
+@media(max-width:800px){.placeholder{padding-top:65px;padding-bottom:65px}}
+</style>
+</head>
+<body>
+<nav aria-label="Main navigation">
+<a class="brand" href="https://sbradlow.github.io/Mathematical-Marigolds/">Mathematical Marigolds<span> ✳</span></a>
+<div class="navlinks"><a href="https://sbradlow.github.io/Mathematical-Marigolds/#story">The idea</a><a href="https://sbradlow.github.io/Mathematical-Marigolds/#seven">Seven symmetries</a><a href="frieze-symmetries.html#builder">Build a frieze</a></div>
+</nav>
+<main>
+<section class="container placeholder">
+<h1>Geometry-preserving transformations of the plane</h1>
+<div class="construction">
+<p>Under construction</p>
+<a class="cta" href="frieze-symmetries.html#transformations"><span aria-hidden="true">←</span> Return to frieze symmetries</a>
+</div>
+</section>
+</main>
+<footer class="footer"><span>© Mathematical Marigolds · Joni Brenner &amp; Steven Bradlow</span><span>Beadwork and mathematical symmetry</span></footer>
+</body>
+</html>
