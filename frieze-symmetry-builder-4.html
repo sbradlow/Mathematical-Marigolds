@@ -81,7 +81,7 @@
 </section>
 <section class="panel section">
 <h2>2. Build the symmetry group</h2>
-<p class="hint">Translation by d is included. Choose additional symmetry generators; the frieze pattern incorporates the effect.</p>
+<p class="hint">Translation by d is included. Choose additional symmetry generators. The resulting frieze pattern incorporates the corresponding symmetry.</p>
 <div id="buildButtons" class="symmetry-buttons"></div>
 <div class="picker" id="buildPicker" hidden><p class="hint" id="buildPrompt" style="margin:0 0 7px"></p><div class="actions"><input class="number" id="buildValue" type="number" step="any" value="0" aria-label="Generator x coordinate"><button class="small" id="buildConfirm">Use x</button><button class="small" id="buildCancel">Cancel</button></div></div>
 <div id="buildFeedback" class="feedback" role="status"></div>
@@ -90,7 +90,7 @@
 </section>
 <section class="panel section test-panel">
 <h2>3. Test for additional induced symmetries</h2>
-<p class="hint">Test any type not selected in Panel 2. A matching image flashes; testing does not add a generator.</p>
+<p class="hint">Test for symmetries not selected in Panel 2.  The image flashes for induced symmetries.</p>
 <label class="field">Glide distance for G<select class="select" id="glideTest"><option value=".5">d/2</option><option value="1">d</option></select></label>
 <div id="testButtons" class="symmetry-buttons"></div>
 <div class="picker" id="testPicker" hidden><p class="hint" id="testPrompt" style="margin:0 0 7px"></p><div class="actions"><input class="number" id="testValue" type="number" step="any" value="0" aria-label="Test x coordinate"><button class="small" id="testConfirm">Use x</button><button class="small" id="testCancel">Cancel</button></div></div>
